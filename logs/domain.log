@@ -1,4 +1,4 @@
-=== VERIFICACIÓN DE DOMINIO - 2026-12-20 20:49:43 UTC ===
+=== VERIFICACIÓN DE DOMINIO - 2026-12-21 02:51:35 UTC ===
 
 🌐 DOMINIO PRINCIPAL: chakielroms.com
 🔗 GITHUB PAGES: chakielzero.github.io
@@ -14,11 +14,11 @@
 ❌ No hay registros AAAA
 
 📋 Registros MX:
+15 eforward4.registrar-servers.com.
+20 eforward5.registrar-servers.com.
 10 eforward1.registrar-servers.com.
 10 eforward2.registrar-servers.com.
 10 eforward3.registrar-servers.com.
-15 eforward4.registrar-servers.com.
-20 eforward5.registrar-servers.com.
 
 📋 Registros TXT:
 "v=spf1 include:spf.efwd.registrar-servers.com ~all"
@@ -36,7 +36,7 @@ notBefore=Nov 15 13:13:49 2026 GMT
 notAfter=Feb 13 13:13:48 2027 GMT
 
 === TIEMPO DE RESPUESTA ===
-⏱️ Tiempo de respuesta: 0.043472s
+⏱️ Tiempo de respuesta: 0.032561s
 
 === REDIRECCIONES ===
 🔄 Verificando redirección www -> no-www:
@@ -47,4 +47,4 @@ Estado www.chakielroms.com: 301
 
 === RESUMEN ===
 ✅ Dominio funcionando correctamente
-📊 Verificación completada: 2026-12-20 20:49:43 UTC
+📊 Verificación completada: 2026-12-21 02:51:35 UTC
