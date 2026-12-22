@@ -1,70 +1,23 @@
-=== VERIFICACIÓN DE ENLACES ROTOS - 2026-12-21 10:19:28 UTC ===
+=== VERIFICACIÓN DE ENLACES ROTOS - 2026-12-22 09:58:27 UTC ===
 
 🌐 Dominio verificado: https://chakielroms.com
-📅 Fecha de verificación: 2026-12-21 10:19:28 UTC
+📅 Fecha de verificación: 2026-12-22 09:58:27 UTC
 
 📄 Archivos HTML encontrados: 14
-./ps4/index.html
-./wii/index.html
 ./index.html
-./android/index.html
+./ps4/index.html
 ./dmca/index.html
-./gamecube/index.html
-./3ds/index.html
-./xbox/index.html
+./ps3/index.html
 ./ps2/index.html
 ./wiiu/index.html
 ./wiiu/dmca/index.html
+./3ds/index.html
 ./pc/index.html
 ./psvita/index.html
-./ps3/index.html
-
-🔍 Analizando: ./ps4/index.html
-  📎 Enlaces href encontrados:
-    - http://chakielroms.com/ps4/
-    - assets/icons/icon.png
-    - /site.webmanifest
-    - assets/icons/favicon.ico
-    - https://chakielroms.com/android/assets/css/dark.css
-    - https://fonts.googleapis.com/css2?family=Press+Start+2P&display=swap
-    - https://www.youtube.com/@ChakielZero
-    - https://www.tiktok.com/@chakielzero
-    - https://www.instagram.com/gerardo.bricenoo/
-    - https://www.chakielemuladores.com/
-    - https://youtube.com/shorts/2m-sf_1oz9o?si=_7jnDIUxUeWeH5ev
-    - https://chakielroms.com/dmca
-  🖼️ Enlaces src encontrados:
-    - images.jpeg
-    - chakiel.png
-    - assets/icons/youtube.png
-    - assets/icons/tiktok.png
-    - assets/icons/instagram.png
-    - assets/icons/chakiel.png
-    - https://chakielroms.com/assets/js/game.js
-
-🔍 Analizando: ./wii/index.html
-  📎 Enlaces href encontrados:
-    - http://chakielroms.com/wii/
-    - assets/icons/icon.png
-    - /site.webmanifest
-    - assets/icons/favicon.ico
-    - https://chakielroms.com/android/assets/css/dark.css
-    - https://fonts.googleapis.com/css2?family=Press+Start+2P&display=swap
-    - https://www.youtube.com/@ChakielZero
-    - https://www.tiktok.com/@chakielzero
-    - https://www.instagram.com/gerardo.bricenoo/
-    - https://www.chakielemuladores.com/
-    - https://chakielroms.com
-    - https://youtube.com/shorts/2m-sf_1oz9o?si=_7jnDIUxUeWeH5ev
-    - https://chakielroms.com/dmca
-  🖼️ Enlaces src encontrados:
-    - images.jpeg
-    - chakiel.png
-    - assets/icons/youtube.png
-    - assets/icons/tiktok.png
-    - assets/icons/instagram.png
-    - assets/icons/chakiel.png
-    - https://chakielroms.com/assets/js/game.js
+./gamecube/index.html
+./xbox/index.html
+./android/index.html
+./wii/index.html
 
 🔍 Analizando: ./index.html
   📎 Enlaces href encontrados:
@@ -171,9 +124,9 @@
     - https://cdn.jsdelivr.net/gh/Chakielzero/imagenes@main/youtube.webp
     - https://cdn.jsdelivr.net/gh/Chakielzero/imagenes@main/telegram.webp
 
-🔍 Analizando: ./android/index.html
+🔍 Analizando: ./ps4/index.html
   📎 Enlaces href encontrados:
-    - http://chakielroms.com/android/
+    - http://chakielroms.com/ps4/
     - assets/icons/icon.png
     - /site.webmanifest
     - assets/icons/favicon.ico
@@ -183,7 +136,6 @@
     - https://www.tiktok.com/@chakielzero
     - https://www.instagram.com/gerardo.bricenoo/
     - https://www.chakielemuladores.com/
-    - https://chakielroms.com
     - https://youtube.com/shorts/2m-sf_1oz9o?si=_7jnDIUxUeWeH5ev
     - https://chakielroms.com/dmca
   🖼️ Enlaces src encontrados:
@@ -209,57 +161,9 @@
     - https://www.chakielroms.com/
     - https://www.chakielroms.com/
 
-🔍 Analizando: ./gamecube/index.html
+🔍 Analizando: ./ps3/index.html
   📎 Enlaces href encontrados:
-    - http://chakielroms.com/gamecube/
-    - assets/icons/icon.png
-    - /site.webmanifest
-    - assets/icons/favicon.ico
-    - https://chakielroms.com/android/assets/css/dark.css
-    - https://fonts.googleapis.com/css2?family=Press+Start+2P&display=swap
-    - https://www.youtube.com/@ChakielZero
-    - https://www.tiktok.com/@chakielzero
-    - https://www.instagram.com/gerardo.bricenoo/
-    - https://www.chakielemuladores.com/
-    - https://chakielroms.com
-    - https://youtube.com/shorts/2m-sf_1oz9o?si=_7jnDIUxUeWeH5ev
-    - https://chakielroms.com/dmca
-  🖼️ Enlaces src encontrados:
-    - images.jpeg
-    - chakiel.png
-    - assets/icons/youtube.png
-    - assets/icons/tiktok.png
-    - assets/icons/instagram.png
-    - assets/icons/chakiel.png
-    - https://chakielroms.com/assets/js/game.js
-
-🔍 Analizando: ./3ds/index.html
-  📎 Enlaces href encontrados:
-    - http://chakielroms.com/3ds/
-    - assets/icons/icon.png
-    - /site.webmanifest
-    - assets/icons/favicon.ico
-    - https://chakielroms.com/android/assets/css/dark.css
-    - https://fonts.googleapis.com/css2?family=Press+Start+2P&display=swap
-    - https://www.youtube.com/@ChakielZero
-    - https://www.tiktok.com/@chakielzero
-    - https://www.instagram.com/gerardo.bricenoo/
-    - https://www.chakielemuladores.com/
-    - https://chakielroms.com
-    - https://youtube.com/shorts/2m-sf_1oz9o?si=_7jnDIUxUeWeH5ev
-    - https://chakielroms.com/dmca
-  🖼️ Enlaces src encontrados:
-    - images.jpeg
-    - chakiel.png
-    - assets/icons/youtube.png
-    - assets/icons/tiktok.png
-    - assets/icons/instagram.png
-    - assets/icons/chakiel.png
-    - https://chakielroms.com/assets/js/game.js
-
-🔍 Analizando: ./xbox/index.html
-  📎 Enlaces href encontrados:
-    - http://chakielroms.com/android/
+    - http://chakielroms.com/ps3/
     - assets/icons/icon.png
     - /site.webmanifest
     - assets/icons/favicon.ico
@@ -351,6 +255,30 @@
     - https://www.chakielroms.com/
     - https://www.chakielroms.com/
 
+🔍 Analizando: ./3ds/index.html
+  📎 Enlaces href encontrados:
+    - http://chakielroms.com/3ds/
+    - assets/icons/icon.png
+    - /site.webmanifest
+    - assets/icons/favicon.ico
+    - https://chakielroms.com/android/assets/css/dark.css
+    - https://fonts.googleapis.com/css2?family=Press+Start+2P&display=swap
+    - https://www.youtube.com/@ChakielZero
+    - https://www.tiktok.com/@chakielzero
+    - https://www.instagram.com/gerardo.bricenoo/
+    - https://www.chakielemuladores.com/
+    - https://chakielroms.com
+    - https://youtube.com/shorts/2m-sf_1oz9o?si=_7jnDIUxUeWeH5ev
+    - https://chakielroms.com/dmca
+  🖼️ Enlaces src encontrados:
+    - images.jpeg
+    - chakiel.png
+    - assets/icons/youtube.png
+    - assets/icons/tiktok.png
+    - assets/icons/instagram.png
+    - assets/icons/chakiel.png
+    - https://chakielroms.com/assets/js/game.js
+
 🔍 Analizando: ./pc/index.html
   📎 Enlaces href encontrados:
     - http://chakielroms.com/pc/
@@ -399,9 +327,81 @@
     - assets/icons/chakiel.png
     - https://chakielroms.com/assets/js/game.js
 
-🔍 Analizando: ./ps3/index.html
+🔍 Analizando: ./gamecube/index.html
   📎 Enlaces href encontrados:
-    - http://chakielroms.com/ps3/
+    - http://chakielroms.com/gamecube/
+    - assets/icons/icon.png
+    - /site.webmanifest
+    - assets/icons/favicon.ico
+    - https://chakielroms.com/android/assets/css/dark.css
+    - https://fonts.googleapis.com/css2?family=Press+Start+2P&display=swap
+    - https://www.youtube.com/@ChakielZero
+    - https://www.tiktok.com/@chakielzero
+    - https://www.instagram.com/gerardo.bricenoo/
+    - https://www.chakielemuladores.com/
+    - https://chakielroms.com
+    - https://youtube.com/shorts/2m-sf_1oz9o?si=_7jnDIUxUeWeH5ev
+    - https://chakielroms.com/dmca
+  🖼️ Enlaces src encontrados:
+    - images.jpeg
+    - chakiel.png
+    - assets/icons/youtube.png
+    - assets/icons/tiktok.png
+    - assets/icons/instagram.png
+    - assets/icons/chakiel.png
+    - https://chakielroms.com/assets/js/game.js
+
+🔍 Analizando: ./xbox/index.html
+  📎 Enlaces href encontrados:
+    - http://chakielroms.com/android/
+    - assets/icons/icon.png
+    - /site.webmanifest
+    - assets/icons/favicon.ico
+    - https://chakielroms.com/android/assets/css/dark.css
+    - https://fonts.googleapis.com/css2?family=Press+Start+2P&display=swap
+    - https://www.youtube.com/@ChakielZero
+    - https://www.tiktok.com/@chakielzero
+    - https://www.instagram.com/gerardo.bricenoo/
+    - https://www.chakielemuladores.com/
+    - https://chakielroms.com
+    - https://youtube.com/shorts/2m-sf_1oz9o?si=_7jnDIUxUeWeH5ev
+    - https://chakielroms.com/dmca
+  🖼️ Enlaces src encontrados:
+    - images.jpeg
+    - chakiel.png
+    - assets/icons/youtube.png
+    - assets/icons/tiktok.png
+    - assets/icons/instagram.png
+    - assets/icons/chakiel.png
+    - https://chakielroms.com/assets/js/game.js
+
+🔍 Analizando: ./android/index.html
+  📎 Enlaces href encontrados:
+    - http://chakielroms.com/android/
+    - assets/icons/icon.png
+    - /site.webmanifest
+    - assets/icons/favicon.ico
+    - https://chakielroms.com/android/assets/css/dark.css
+    - https://fonts.googleapis.com/css2?family=Press+Start+2P&display=swap
+    - https://www.youtube.com/@ChakielZero
+    - https://www.tiktok.com/@chakielzero
+    - https://www.instagram.com/gerardo.bricenoo/
+    - https://www.chakielemuladores.com/
+    - https://chakielroms.com
+    - https://youtube.com/shorts/2m-sf_1oz9o?si=_7jnDIUxUeWeH5ev
+    - https://chakielroms.com/dmca
+  🖼️ Enlaces src encontrados:
+    - images.jpeg
+    - chakiel.png
+    - assets/icons/youtube.png
+    - assets/icons/tiktok.png
+    - assets/icons/instagram.png
+    - assets/icons/chakiel.png
+    - https://chakielroms.com/assets/js/game.js
+
+🔍 Analizando: ./wii/index.html
+  📎 Enlaces href encontrados:
+    - http://chakielroms.com/wii/
     - assets/icons/icon.png
     - /site.webmanifest
     - assets/icons/favicon.ico
@@ -438,4 +438,4 @@
   - Advertencias: 0
   - Errores: 1
 
-✅ Verificación completada: 2026-12-21 10:19:28 UTC
+✅ Verificación completada: 2026-12-22 09:58:27 UTC
