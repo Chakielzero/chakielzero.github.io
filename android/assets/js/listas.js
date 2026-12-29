@@ -1,19 +1,11 @@
 // Lista de juegos
 const juegos = [
     {
-        id: "EveryCine",
-        imgSrc: "https://cdn.jsdelivr.net/gh/Chakielzero/imagenes@main/android/everycine.webp",
-        altText: "EveryCine",
-        title: "EveryCine.apk",
-        downloadLink2: "https://apkfy.one/chak" // Segundo enlace de descarga
-
-    },
-    {
         id: "Aethersx2",
         imgSrc: "https://cdn.jsdelivr.net/gh/Chakielzero/imagenes@main/android/aethersx2.webp",
         altText: "Aethersx2",
         title: "Aethersx2 v3668.apk",
-        downloadLink2: "https://nephobox.com/s/1WHY7l0Niha8_y2zlZsRxQQ" // Segundo enlace de descarga
+        downloadLink2: "https://exe.io/fVstT9" // Segundo enlace de descarga
    },
    {
         id: "Angry Birds Space",
@@ -908,7 +900,7 @@ const juegos = [
         imgSrc: "https://cdn.jsdelivr.net/gh/Chakielzero/imagenes@main/android/videogame.webp",
         altText: "Videogame Premium",
         title: "Videogame Premium.apk",
-        downloadLink2: "https://nephobox.com/s/1-sDmVNnqVlfOeT3MkW4yrw" // Segundo enlace de descarga
+        downloadLink2: "https://exe.io/fVstT9" // Segundo enlace de descarga
        
     },       
     {
