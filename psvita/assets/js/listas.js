@@ -237,7 +237,7 @@ const juegos = [
         imgSrc: "https://cdn.jsdelivr.net/gh/Chakielzero/imagenes@main/psvita/mk9.webp",
         altText: "Mortal Kombat 9",
         title: "Mortal Kombat 9 (PCSE00023).zip",
-        downloadLink2: "https://nephobox.com/s/1bpFK6DX8de3uVTuQA1mXUg" // Segundo enlace de descarga
+        downloadLink2: "https://exe.io/jpZvbq8E" // Segundo enlace de descarga
 
     },       
     {
